@@ -74,7 +74,7 @@ build:
   # Required: https://github.com/<owner>/<repo>
   repo_url: "https://github.com/youcanneverhacktendoyo-stack/ExploreDeeper"
   # Required: public | private
-  repo_visibility: private
+  repo_visibility: public
   # Optional: 40-char non-zero hex commit SHA (omit to use local git HEAD)
   # commit_sha: ""
   # Required: android_spatial | unity | ue | godot | custom (max 20 characters)
