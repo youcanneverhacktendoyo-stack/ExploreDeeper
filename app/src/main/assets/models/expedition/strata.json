@@ -1,0 +1,35 @@
+{
+  "segments": 31,
+  "metresPerSegment": 24.32,
+  "boundaries": [
+    80,
+    160,
+    250,
+    360,
+    460,
+    560,
+    660
+  ],
+  "transitionHalfWidths": [
+    19,
+    22,
+    25,
+    26,
+    22,
+    24,
+    25
+  ],
+  "radialSamples": 96,
+  "rowsPerSegment": 44,
+  "chamberProfiles": [
+    "karst gallery",
+    "cold trap",
+    "mine crosscut",
+    "basalt slot",
+    "fault planes",
+    "buried cistern",
+    "service hall",
+    "terminal chamber"
+  ],
+  "wallUV": "metric_ring"
+}

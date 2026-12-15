@@ -1,0 +1,52 @@
+# Gradle files
+.gradle/
+build/
+
+# Local configuration file (sdk path, etc)
+local.properties
+
+# Log/OS Files
+*.log
+.DS_Store
+
+# Android Studio generated files and folders
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+output.json
+
+# IntelliJ
+*.iml
+.idea/
+misc.xml
+deploymentTargetDropDown.xml
+render.experimental.xml
+
+# Keystore files
+*.jks
+*.keystore
+
+# Google Services (e.g. APIs or Firebase)
+google-services.json
+
+# Android Profiling
+*.hprof
+
+# Local PICO CLI runtime state
+/.pico-env.json
+
+# VibeLab publishing upload inputs (local only)
+/assets/
+
+# Local agent workspace, scratch evidence and Blender sources
+/.trae/
+/.scratch/
+/artifacts/
+.vibelab/
+
+# Legacy superseded GLBs retained locally as provenance; not loaded at runtime
+/app/src/main/assets/models/entrance/ruin_abyss_entrance.glb
+/app/src/main/assets/models/player/first_person_body.glb
+/app/src/main/assets/models/player/third_person_explorer.glb
+/app/src/main/assets/models/player/third_person_explorer_articulated.glb

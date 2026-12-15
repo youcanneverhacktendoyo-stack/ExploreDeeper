@@ -1,0 +1,37 @@
+[
+  {
+    "kind": "energy_cell",
+    "bytes": 96420,
+    "vertices": 1352
+  },
+  {
+    "kind": "shield",
+    "bytes": 64640,
+    "vertices": 712
+  },
+  {
+    "kind": "time_slow",
+    "bytes": 78608,
+    "vertices": 984
+  },
+  {
+    "kind": "air_dash",
+    "bytes": 130732,
+    "vertices": 1984
+  },
+  {
+    "kind": "safety_rope",
+    "bytes": 351076,
+    "vertices": 2288
+  },
+  {
+    "kind": "abyss_shard",
+    "bytes": 196940,
+    "vertices": 309
+  },
+  {
+    "kind": "gold_coin",
+    "bytes": 49532,
+    "vertices": 800
+  }
+]

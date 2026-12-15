@@ -1,0 +1,19 @@
+{
+  "well": "app/src/main/assets/models/entrance/vertical_ruin_well.glb",
+  "blenderBounds": [
+    [
+      -0.43440499901771545,
+      -0.27751001715660095,
+      -0.7984611392021179
+    ],
+    [
+      0.44046199321746826,
+      0.49028903245925903,
+      0.0
+    ]
+  ],
+  "coverFragments": 8,
+  "openingDirection": "Blender +Z / glTF +Y",
+  "lipHeight": 0,
+  "removedBottomFaces": 7734
+}

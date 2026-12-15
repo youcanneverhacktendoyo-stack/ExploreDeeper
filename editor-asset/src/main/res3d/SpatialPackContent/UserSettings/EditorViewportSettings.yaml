@@ -1,0 +1,21 @@
+serializedVersion: 2
+toolsConfig:
+  CurrentToolTypeID: 1
+  CurrentCoordTypeID: 0
+  CurrentAbsorbTypeID: 0
+camerasConfig:
+  - Guid: b70f5868-fd54-4b81-8cdb-30e82c0d9b6c
+    Name: ExploreDeeperEnvironment
+    Path: Sources/Scenes/ExploreDeeperEnvironment.usda
+    Pos:
+      x: 0
+      y: 0.6
+      z: 1
+    Rotation:
+      x: -0.2669336
+      y: -0
+      z: -0
+      w: 0.96371496
+    RoamRadius: 1.1661904
+customConfig:
+  []

@@ -1,0 +1,72 @@
+[
+  {
+    "name": "lantern_ledge",
+    "depth": 12,
+    "azimuth": 153,
+    "triangles": 5296,
+    "materials": 4
+  },
+  {
+    "name": "calcite_gallery",
+    "depth": 40,
+    "azimuth": 207,
+    "triangles": 5830,
+    "materials": 3
+  },
+  {
+    "name": "icefall",
+    "depth": 83,
+    "azimuth": 160,
+    "triangles": 6218,
+    "materials": 3
+  },
+  {
+    "name": "mine_hoist",
+    "depth": 172,
+    "azimuth": 207,
+    "triangles": 5436,
+    "materials": 4
+  },
+  {
+    "name": "magma_seam",
+    "depth": 264,
+    "azimuth": 219,
+    "triangles": 3928,
+    "materials": 2
+  },
+  {
+    "name": "quartz_fault",
+    "depth": 374,
+    "azimuth": 147,
+    "triangles": 3800,
+    "materials": 2
+  },
+  {
+    "name": "buried_archive",
+    "depth": 474,
+    "azimuth": 202,
+    "triangles": 6352,
+    "materials": 4
+  },
+  {
+    "name": "core_conduit",
+    "depth": 576,
+    "azimuth": 152,
+    "triangles": 3676,
+    "materials": 3
+  },
+  {
+    "name": "black_chamber",
+    "depth": 668,
+    "azimuth": 222,
+    "triangles": 3388,
+    "materials": 2
+  },
+  {
+    "name": "core",
+    "depth": 719,
+    "azimuth": 169,
+    "triangles": 4792,
+    "materials": 4
+  }
+]
